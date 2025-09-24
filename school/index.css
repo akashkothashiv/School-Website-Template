@@ -1,0 +1,20 @@
+.hero-section {
+    padding: 50px 0px;
+}
+
+.section {
+    padding: 50px 0px;
+}
+
+.section-lt {
+    background-color: #eee;
+}
+
+.any-question {
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcIiNk61ejzN_sz8P9TJh6i1wJb1eb3UGNVQ&s');
+    background-position: center;
+    background-size: cover;
+    height: 400px;
+    width: 100%;
+    background-attachment: fixed;
+}
